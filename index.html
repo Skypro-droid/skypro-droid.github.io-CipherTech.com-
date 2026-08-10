@@ -1192,7 +1192,15 @@
       const formData = new FormData();
       formData.append('file', file);
       formData.append('upload_preset', CLOUDINARY_PRESET);
-      formData.append('folder', 'ciphertech_posts');
+      // NOTE: no 'folder' override here on purpose. The ciphertech_upload
+      // preset itself already has a fixed Asset Folder configured
+      // ("post") in Cloudinary's dashboard. On accounts using Cloudinary's
+      // newer Dynamic Folder Mode, sending a conflicting client-side
+      // 'folder' value alongside a preset that already has its own fixed
+      // asset folder can cause the upload to be rejected outright — which
+      // is the most likely real cause of the "Cloudinary upload failed"
+      // errors being seen. Letting the preset's own folder setting apply
+      // on its own avoids that conflict.
 
       // Cloudinary has only two upload resource types: 'image' and 'video'.
       // Audio files (mp3/wav/etc.) must go through the 'video' endpoint —
@@ -1213,7 +1221,12 @@
       );
       const data = await res.json();
       if (data.secure_url) return data.secure_url;
-      throw new Error('Cloudinary upload failed');
+      // Surface Cloudinary's own real reason (e.g. "Invalid upload preset",
+      // "File size too large", "Upload preset must be whitelisted for
+      // unsigned uploads") instead of a generic message that hides it —
+      // this is what actually tells us what's wrong, instead of guessing.
+      const reason = (data.error && data.error.message) ? data.error.message : 'Unknown error (no details returned)';
+      throw new Error(reason);
     };
 
     window.savePostToFirebase = async function(postData, mediaFile) {
