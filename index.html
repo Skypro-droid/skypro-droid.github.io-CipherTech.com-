@@ -1185,7 +1185,7 @@
 
     // ===== SAVE POST TO FIRESTORE =====
     // ===== CLOUDINARY CONFIG =====
-    const CLOUDINARY_CLOUD = 'dfrcrlky';
+    const CLOUDINARY_CLOUD = 'dfrcrlkcy'; // confirmed correct via Cloudinary dashboard screenshot — was previously missing a 'c' ('dfrcrlky'), causing every upload to fail against a nonexistent account
     const CLOUDINARY_PRESET = 'ciphertech_upload';
 
     window.uploadToCloudinary = async function(file) {
