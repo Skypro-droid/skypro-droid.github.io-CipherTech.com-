@@ -1369,6 +1369,7 @@
   <a href="#ads" onclick="closeMobile()">Launch Ads</a>
   <a href="#boost" onclick="closeMobile()">📈 Boost</a>
   <a href="#musicboost" onclick="closeMobile()">🎵 Music</a>
+  <a href="#liveboost" onclick="closeMobile()">🔴 Live</a>
   <a href="#about" onclick="closeMobile()">About</a>
   <a href="#reviews" onclick="closeMobile()">Reviews</a>
   <a href="#contact" onclick="closeMobile()">Contact</a>
@@ -1394,6 +1395,7 @@
     <a href="#ads">Ads</a>
     <a href="#boost">Boost</a>
     <a href="#musicboost">Music</a>
+    <a href="#liveboost">Live</a>
     <a href="#about">About</a>
     <a href="#reviews">Reviews</a>
     <a href="#contact">Contact</a>
@@ -1772,6 +1774,12 @@
     <p class="sub">Every song/artist boost submitted by visitors</p>
     <div class="active-ads-grid" id="ownerMusicBoostOrdersList">
       <p style="text-align:center;color:var(--muted);font-size:0.85rem;">No music boost orders yet</p>
+    </div>
+
+    <h2 style="margin-top:26px;">🔴 Live Streaming Boost Orders</h2>
+    <p class="sub">Every live stream boost submitted by visitors</p>
+    <div class="active-ads-grid" id="ownerLiveBoostOrdersList">
+      <p style="text-align:center;color:var(--muted);font-size:0.85rem;">No live boost orders yet</p>
     </div>
   </div>
 </div>
@@ -2275,6 +2283,105 @@
 
     <p style="font-size:0.72rem;color:var(--muted);text-align:center;margin-top:12px;">
       ⚡ CipherTech.com logo watermark included • 📧 Email confirmation sent instantly
+    </p>
+  </div>
+</div>
+
+<!-- ===================== LIVE STREAMING BOOST ===================== -->
+<section class="boost-section fade-in" id="liveboost">
+  <h2>🔴 <span style="background:linear-gradient(135deg,#ef4444,var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Live Streaming Boost</span></h2>
+  <p class="sub">Paste your live stream link and CipherTech features it as a sponsored "LIVE NOW" widget across the site — real viewers, real reach, while you're actually live.</p>
+
+  <div class="boost-platforms" id="livePlatformPreview">
+    <span class="boost-plat-btn" style="cursor:default;"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-4px;margin-right:4px;"><rect x="0" y="0" width="24" height="24" rx="6" fill="#9146FF"/><path d="M6 4h13v10l-4 4h-4l-2 2H7v-2H4V7z" fill="white"/><rect x="10" y="7" width="1.5" height="5" fill="#9146FF"/><rect x="14" y="7" width="1.5" height="5" fill="#9146FF"/></svg>Twitch</span>
+    <span class="boost-plat-btn" style="cursor:default;"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-4px;margin-right:4px;"><circle cx="12" cy="12" r="12" fill="#FF0000"/><circle cx="12" cy="12" r="7" fill="white"/><circle cx="12" cy="12" r="5.2" fill="#FF0000"/><path d="M10.3 9.3l4 2.7-4 2.7z" fill="white"/></svg>YouTube Live</span>
+    <span class="boost-plat-btn" style="cursor:default;"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="0" y="0" width="24" height="24" rx="6" fill="#1877F2"/><path d="M15.5 8.5h-2c-.3 0-.7.4-.7.8V11h2.6l-.4 2.6h-2.2V19h-2.7v-5.4H8.5V11h1.6V9c0-1.6 1.1-3 2.9-3h2.5v2.5z" fill="white"/></svg>Facebook Live</span>
+    <span class="boost-plat-btn" style="cursor:default;"><svg width="18" height="18" viewBox="0 0 24 24"><defs><linearGradient id="igLiveGrad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFDC80"/><stop offset="25%" stop-color="#FCAF45"/><stop offset="50%" stop-color="#F77737"/><stop offset="75%" stop-color="#E1306C"/><stop offset="100%" stop-color="#C13584"/></linearGradient></defs><rect x="0" y="0" width="24" height="24" rx="6" fill="url(#igLiveGrad)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="white" stroke-width="1.6"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="white" stroke-width="1.6"/><circle cx="16.4" cy="7.6" r="1" fill="white"/></svg>Instagram Live</span>
+    <span class="boost-plat-btn" style="cursor:default;"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="0" y="0" width="24" height="24" rx="6" fill="#000"/><path d="M15.5 4.5c.4 1.8 1.6 3 3.4 3.2v2.5c-1.2 0-2.4-.4-3.4-1.1v5.6c0 2.8-2.3 5-5 5s-5-2.2-5-5 2.3-5 5-5c.3 0 .6 0 .9.1v2.6c-.3-.1-.6-.2-.9-.2-1.4 0-2.5 1.1-2.5 2.5S8.6 17.2 10 17.2s2.6-1.1 2.6-2.5V4.5h2.9z" fill="#25F4EE"/><path d="M14.8 4.5c.4 1.8 1.6 3 3.4 3.2v2.5c-1.2 0-2.4-.4-3.4-1.1v5.6c0 2.8-2.3 5-5 5s-5-2.2-5-5 2.3-5 5-5c.3 0 .6 0 .9.1v2.6c-.3-.1-.6-.2-.9-.2-1.4 0-2.5 1.1-2.5 2.5s1.1 2.5 2.5 2.5 2.6-1.1 2.6-2.5V4.5h2.4z" fill="#FE2C55" opacity="0.75"/></svg>TikTok Live</span>
+    <span class="boost-plat-btn" style="cursor:default;"><svg width="18" height="18" viewBox="0 0 24 24"><rect x="0" y="0" width="24" height="24" rx="6" fill="#53FC18"/><path d="M5 5h3v5.5L12.5 5H16l-5 6 5.3 8h-3.6l-3.7-5.8V19H5z" fill="#000"/></svg>Kick</span>
+  </div>
+
+  <div class="pricing-grid" id="livePricingGridPage" style="max-width:900px;margin:0 auto 30px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));"></div>
+
+  <button class="launch-ad-btn" onclick="openLiveBoostModal()" ontouchend="openLiveBoostModal();event.preventDefault();">
+    🔴 Boost My Live Stream
+  </button>
+</section>
+
+<!-- ===================== LIVE STREAMING BOOST MODAL ===================== -->
+<div class="overlay" id="liveBoostModal" onclick="overlayClick(event,'liveBoostModal')">
+  <div class="modal" style="max-width:560px;max-height:90vh;overflow-y:auto;">
+    <button class="modal-close" onclick="closeModal('liveBoostModal')">✕</button>
+    <h2>🔴 Boost Your Live Stream</h2>
+    <p class="sub">Paste your live link while you're live — CipherTech features it as a sponsored "LIVE NOW" widget across the site</p>
+
+    <div class="label-sm">Platform You're Streaming On</div>
+    <div class="platform-grid" id="livePlatformGrid">
+      <label class="platform-check checked" onclick="selectLivePlatform(this,'Twitch')"><input type="radio" name="livePlat" checked><span class="platform-icon">🟣</span> Twitch</label>
+      <label class="platform-check" onclick="selectLivePlatform(this,'YouTube Live')"><input type="radio" name="livePlat"><span class="platform-icon">▶️</span> YouTube Live</label>
+      <label class="platform-check" onclick="selectLivePlatform(this,'Facebook Live')"><input type="radio" name="livePlat"><span class="platform-icon">📘</span> Facebook Live</label>
+      <label class="platform-check" onclick="selectLivePlatform(this,'Instagram Live')"><input type="radio" name="livePlat"><span class="platform-icon">📸</span> Instagram Live</label>
+      <label class="platform-check" onclick="selectLivePlatform(this,'TikTok Live')"><input type="radio" name="livePlat"><span class="platform-icon">🎵</span> TikTok Live</label>
+      <label class="platform-check" onclick="selectLivePlatform(this,'Kick')"><input type="radio" name="livePlat"><span class="platform-icon">🟢</span> Kick</label>
+    </div>
+
+    <div class="form-group">
+      <label>Stream Title</label>
+      <input type="text" id="liveTitle" placeholder="e.g. Late night gameplay — come hang out!">
+    </div>
+    <div class="form-group">
+      <label>Link to Your LIVE Stream (must be live/startable now)</label>
+      <input type="url" id="liveLink" placeholder="https://twitch.tv/yourchannel">
+      <p style="font-size:0.72rem;color:var(--muted);margin-top:6px;">Anyone who clicks your widget is sent straight here to watch you live</p>
+    </div>
+
+    <div class="label-sm">Thumbnail (optional but recommended)</div>
+    <div class="media-drop" onclick="document.getElementById('liveThumbInput').click()">
+      <div class="icon">🖼</div>
+      <p><strong>Tap to upload</strong> a stream thumbnail/screenshot</p>
+      <input type="file" id="liveThumbInput" accept="image/*" onchange="previewLiveThumb(event)">
+    </div>
+    <div id="liveThumbPreviewWrap" class="media-preview"></div>
+
+    <textarea class="caption-area" id="liveCaption" placeholder="Caption for your widget... #LiveNow 🔴"></textarea>
+
+    <div class="label-sm" style="margin-top:14px;">Choose Your Boost Level</div>
+    <div class="pricing-grid" id="livePricingGridModal"></div>
+
+    <div class="ad-summary-box" id="liveSummaryBox">
+      <div class="ad-summary-row"><span>Plan</span><span id="liveSummaryPlan">—</span></div>
+      <div class="ad-summary-row"><span>Featured For</span><span id="liveSummaryDuration">—</span></div>
+      <div class="ad-summary-row"><span>Est. Reach</span><span id="liveSummaryReach">—</span></div>
+      <div class="ad-summary-row"><span>Total</span><span id="liveSummaryTotal" style="color:var(--accent);">—</span></div>
+    </div>
+
+    <div class="form-group">
+      <label>Your Name / Streamer Name</label>
+      <input type="text" id="liveAdvertiserName" placeholder="e.g. Sky Plays">
+    </div>
+    <div class="form-group">
+      <label>Your Email (for receipt & notifications)</label>
+      <input type="email" id="liveAdvertiserEmail" placeholder="your@email.com">
+    </div>
+
+    <div class="label-sm">Payment Method</div>
+    <div class="payment-methods" id="livePayMethods">
+      <div class="pay-method selected" onclick="selectLivePayMethod(this,'card')"><span class="pay-icon">💳</span> Credit Card</div>
+      <div class="pay-method" onclick="selectLivePayMethod(this,'crypto')"><span class="pay-icon">🪙</span> Crypto</div>
+      <div class="pay-method" onclick="selectLivePayMethod(this,'bank')"><span class="pay-icon">🏦</span> Bank Transfer</div>
+      <div class="pay-method" onclick="selectLivePayMethod(this,'paypal')"><span class="pay-icon">🅿️</span> PayPal</div>
+    </div>
+    <div class="form-group" id="livePayRefGroup" style="display:none;">
+      <label>Payment Reference / Transaction ID</label>
+      <input type="text" id="livePayRef" placeholder="Enter your payment reference">
+    </div>
+
+    <button class="btn btn-primary" id="livePayBtn" style="width:100%;padding:13px;font-size:0.92rem;border-radius:10px;margin-top:8px;" onclick="handleLiveBoostPayment()">
+      🔴 Pay & Go Live Boosted
+    </button>
+
+    <p style="font-size:0.72rem;color:var(--muted);text-align:center;margin-top:12px;">
+      ⚡ CipherTech.com logo watermark included • 📧 Email confirmation sent instantly • Widget auto-expires when your featured window ends
     </p>
   </div>
 </div>
@@ -3616,6 +3723,7 @@ function loadOwnerDashboard() {
   list.innerHTML = '<div class="post-loader"><div class="spinner"></div>Loading campaigns...</div>';
   loadOwnerBoostOrders();
   loadOwnerMusicBoostOrders();
+  loadOwnerLiveBoostOrders();
 
   // Firestore is the real, shared source of truth — every advertiser's
   // campaign submission is written there regardless of which browser/device
@@ -3827,6 +3935,55 @@ function renderOwnerMusicBoostOrdersList(orders) {
   }).join('');
 }
 
+function loadOwnerLiveBoostOrders() {
+  const list = document.getElementById('ownerLiveBoostOrdersList');
+  if (!list) return;
+  list.innerHTML = '<div class="post-loader"><div class="spinner"></div>Loading live boost orders...</div>';
+
+  if (!(window._db && window._fsLib)) {
+    renderOwnerLiveBoostOrdersList([]);
+    return;
+  }
+  const { collection, getDocs, query, orderBy } = window._fsLib;
+  getDocs(query(collection(window._db, 'live_boost_orders'), orderBy('startDate', 'desc')))
+    .then(snapshot => {
+      const orders = [];
+      snapshot.forEach(d => orders.push(d.data()));
+      renderOwnerLiveBoostOrdersList(orders);
+    })
+    .catch(err => {
+      console.error('Failed to load live_boost_orders:', err);
+      list.innerHTML = '<p style="text-align:center;color:var(--red);font-size:0.85rem;">Could not load — are you signed in as Owner?</p>';
+    });
+}
+
+function renderOwnerLiveBoostOrdersList(orders) {
+  const list = document.getElementById('ownerLiveBoostOrdersList');
+  if (!list) return;
+  if (!orders || orders.length === 0) {
+    list.innerHTML = '<p style="text-align:center;color:var(--muted);font-size:0.85rem;">No live boost orders yet</p>';
+    return;
+  }
+  const now = new Date();
+  list.innerHTML = orders.map(o => {
+    const exp = new Date(o.expiryDate);
+    const isExpired = exp < now;
+    return `
+    <div class="active-ad-item">
+      <div class="ad-thumb">🔴</div>
+      <div class="ad-info">
+        <strong>${o.streamTitle || ''} — ${o.platform || ''}</strong>
+        <span>${o.advertiser || 'Unknown'} • ${o.plan || ''} • ${o.reach || ''}</span><br>
+        <span style="font-size:0.7rem;">📧 ${o.email || ''}</span>
+      </div>
+      <div style="text-align:right;">
+        <div class="${isExpired ? 'ad-status-expired' : 'ad-status-live'}">${isExpired ? 'Expired' : (o.status === 'pending_review' ? 'Pending Review' : 'Active')}</div>
+        <div style="font-size:0.75rem;color:var(--green);font-weight:700;margin-top:4px;">+$${o.ownerEarning || Math.floor((o.price||0)*0.5)}</div>
+        <div style="font-size:0.65rem;color:var(--muted);">${o.payMethod || ''}${o.payRef ? ' • ' + o.payRef : ''}</div>
+      </div>
+    </div>`;
+  }).join('');
+}
 
 function renderOwnerAdsList(ads) {
   const list = document.getElementById('ownerAdsList');
@@ -4981,6 +5138,329 @@ window.addEventListener('load', () => {
 });
 
 window.addEventListener('load', () => setTimeout(renderMusicPricingGrids, 500));
+
+// =================== LIVE STREAMING BOOST ===================
+const liveBoostPlans = [
+  { key: 'starter',  price: 100,  hours: 3,  reach: 'Local reach',              label: '⚡ Starter' },
+  { key: 'boost',    price: 300,  hours: 6,  reach: 'Wider reach',              label: '🚀 Boost' },
+  { key: 'surge',    price: 700,  hours: 12, reach: 'City-wide reach',          label: '📈 Surge' },
+  { key: 'viral',    price: 1500, hours: 24, reach: 'National reach',           label: '🔥 Viral', popular: true },
+  { key: 'mega',     price: 3000, hours: 48, reach: 'Multi-platform mega reach',label: '👑 Mega' },
+  { key: 'maximum',  price: 5000, hours: 72, reach: 'Maximum views — all platforms, biggest follower reach', label: '💎 Maximum' }
+];
+// Note: hours-featured and reach labels are CipherTech's own reasonable
+// defaults (only the 6 prices were specified) — easy to change any time
+// by editing the `hours`/`reach` values in liveBoostPlans below.
+
+let selectedLivePlatform = 'Twitch';
+let selectedLivePlan = liveBoostPlans[0];
+let selectedLivePayMethod = 'card';
+
+function renderLivePricingGrids() {
+  const html = liveBoostPlans.map((p) => `
+    <div class="pricing-card ${p.popular ? 'popular' : ''}" data-plan="${p.key}" onclick="selectLivePlanFromGrid(this,'${p.key}')">
+      <h4>${p.label}</h4>
+      <div class="price">$${p.price}</div>
+      <p>${p.hours}hrs featured</p>
+    </div>`).join('');
+  const pageGrid = document.getElementById('livePricingGridPage');
+  const modalGrid = document.getElementById('livePricingGridModal');
+  if (pageGrid) pageGrid.innerHTML = html.replace(/onclick="selectLivePlanFromGrid\(this,'([a-z]+)'\)"/g, (m, key) => `onclick="openLiveBoostModalWithPlan('${key}')"`);
+  if (modalGrid) {
+    modalGrid.innerHTML = html;
+    const firstCard = modalGrid.querySelector('.pricing-card');
+    if (firstCard) firstCard.classList.add('selected');
+  }
+}
+
+function selectLivePlanFromGrid(el, key) {
+  const plan = liveBoostPlans.find(p => p.key === key);
+  if (!plan) return;
+  selectedLivePlan = plan;
+  document.querySelectorAll('#livePricingGridModal .pricing-card').forEach(c => c.classList.remove('selected'));
+  el.classList.add('selected');
+  updateLiveSummary();
+}
+
+function openLiveBoostModalWithPlan(key) {
+  openLiveBoostModal();
+  setTimeout(() => {
+    const card = document.querySelector(`#livePricingGridModal .pricing-card[data-plan="${key}"]`);
+    if (card) selectLivePlanFromGrid(card, key);
+  }, 150);
+}
+
+function openLiveBoostModal() {
+  renderLivePricingGrids();
+  selectedLivePlan = liveBoostPlans[0];
+  selectedLivePlatform = 'Twitch';
+  selectedLivePayMethod = 'card';
+
+  // Reset every visual selector and field — without this, a second use in
+  // the same session could show a stale platform/payment-method highlight
+  // while the underlying state had already moved on (the same class of
+  // bug fixed earlier in Music Boost's modal).
+  const platGrid = document.getElementById('livePlatformGrid');
+  if (platGrid) {
+    platGrid.querySelectorAll('.platform-check').forEach((el, i) => {
+      el.classList.toggle('checked', i === 0);
+      const radio = el.querySelector('input[type="radio"]');
+      if (radio) radio.checked = (i === 0);
+    });
+  }
+  const payGrid = document.getElementById('livePayMethods');
+  if (payGrid) {
+    payGrid.querySelectorAll('.pay-method').forEach((el, i) => el.classList.toggle('selected', i === 0));
+  }
+  const payRefGroup = document.getElementById('livePayRefGroup');
+  if (payRefGroup) payRefGroup.style.display = 'none';
+  const payBtn = document.getElementById('livePayBtn');
+  if (payBtn) payBtn.textContent = '🔴 Pay & Go Live Boosted';
+
+  ['liveTitle', 'liveLink', 'liveCaption', 'liveAdvertiserName', 'liveAdvertiserEmail', 'livePayRef'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
+  const thumbPreview = document.getElementById('liveThumbPreviewWrap');
+  if (thumbPreview) thumbPreview.innerHTML = '';
+  const thumbInput = document.getElementById('liveThumbInput');
+  if (thumbInput) thumbInput.value = '';
+
+  updateLiveSummary();
+  openModal('liveBoostModal');
+}
+
+function selectLivePlatform(el, platform) {
+  selectedLivePlatform = platform;
+  el.closest('.platform-grid').querySelectorAll('.platform-check').forEach(l => l.classList.remove('checked'));
+  el.classList.add('checked');
+}
+
+function previewLiveThumb(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const url = URL.createObjectURL(file);
+  const wrap = document.getElementById('liveThumbPreviewWrap');
+  if (wrap) wrap.innerHTML = `<div class="media-preview-item"><img src="${url}" alt="thumbnail"></div>`;
+}
+
+function updateLiveSummary() {
+  document.getElementById('liveSummaryPlan').textContent = selectedLivePlan.label;
+  document.getElementById('liveSummaryDuration').textContent = selectedLivePlan.hours + ' hours';
+  document.getElementById('liveSummaryReach').textContent = selectedLivePlan.reach;
+  document.getElementById('liveSummaryTotal').textContent = '$' + selectedLivePlan.price;
+}
+
+function selectLivePayMethod(el, method) {
+  selectedLivePayMethod = method;
+  el.closest('.payment-methods').querySelectorAll('.pay-method').forEach(m => m.classList.remove('selected'));
+  el.classList.add('selected');
+  const refGroup = document.getElementById('livePayRefGroup');
+  const payBtn = document.getElementById('livePayBtn');
+  if (method === 'card') {
+    if (refGroup) refGroup.style.display = 'none';
+    if (payBtn) payBtn.textContent = '🔴 Pay & Go Live Boosted';
+  } else {
+    if (refGroup) refGroup.style.display = 'block';
+    if (payBtn) payBtn.textContent = '✅ I\'ve Paid → Confirm';
+  }
+}
+
+function validateLiveBoostForm() {
+  const name = document.getElementById('liveAdvertiserName').value.trim();
+  const email = document.getElementById('liveAdvertiserEmail').value.trim();
+  const title = document.getElementById('liveTitle').value.trim();
+  const link = document.getElementById('liveLink').value.trim();
+  if (!name) { showToast('⚠️ Enter your name/streamer name'); return null; }
+  if (!email) { showToast('⚠️ Enter your email'); return null; }
+  if (!title) { showToast('⚠️ Enter your stream title'); return null; }
+  if (!link) { showToast('⚠️ Enter the link viewers will be sent to'); return null; }
+
+  const thumbFile = document.getElementById('liveThumbInput')?.files[0] || null;
+
+  return {
+    name, email, title, link,
+    platform: selectedLivePlatform,
+    thumbFile,
+    caption: document.getElementById('liveCaption').value.trim()
+  };
+}
+
+function handleLiveBoostPayment() {
+  const form = validateLiveBoostForm();
+  if (!form) return;
+
+  if (selectedLivePayMethod !== 'card') {
+    const ref = document.getElementById('livePayRef').value.trim();
+    if (!ref) { showToast('⚠️ Enter your payment reference'); return; }
+    completeLiveBoostSubmission(form, ref);
+    return;
+  }
+
+  const txRef = 'CT-LIVE-' + Date.now();
+  FlutterwaveCheckout({
+    public_key: window.FLW_PUBLIC_KEY,
+    tx_ref: txRef,
+    amount: selectedLivePlan.price,
+    currency: 'USD',
+    payment_options: 'card, ussd, bank_transfer',
+    customer: { email: form.email, name: form.name },
+    meta: { streamTitle: form.title, platform: form.platform, type: 'live_boost' },
+    customizations: {
+      title: 'CipherTech Live Streaming Boost',
+      description: selectedLivePlan.label + ' — ' + form.title,
+      logo: 'https://skypro-droid.github.io/skypro-droid.github.io-CipherTech.com-/logo.jpg'
+    },
+    callback: function(response) {
+      if (response.status === 'successful' || response.status === 'completed') {
+        completeLiveBoostSubmission(form, response.transaction_id || txRef);
+      } else {
+        showToast('❌ Payment failed. Please try again.');
+      }
+    },
+    onclose: function() { showToast('Payment window closed.'); }
+  });
+}
+
+async function completeLiveBoostSubmission(form, payRef) {
+  showToast('⏳ Uploading your live boost...');
+  closeModal('liveBoostModal');
+
+  try {
+    let thumbUrl = '';
+    if (form.thumbFile && typeof window.uploadToCloudinary === 'function') {
+      thumbUrl = await window.uploadToCloudinary(form.thumbFile);
+    }
+
+    const start = new Date();
+    const expiry = new Date(start.getTime() + selectedLivePlan.hours * 60 * 60 * 1000);
+    const orderId = 'LIVE-' + Date.now();
+
+    // Full record (Owner/Admin-only read) — includes email/payment reference.
+    const fullRecord = {
+      id: orderId,
+      advertiser: form.name,
+      email: form.email,
+      streamTitle: form.title,
+      platform: form.platform,
+      link: form.link,
+      caption: form.caption,
+      thumbUrl,
+      plan: selectedLivePlan.label,
+      price: selectedLivePlan.price,
+      reach: selectedLivePlan.reach,
+      ownerEarning: Math.floor(selectedLivePlan.price * 0.5),
+      payMethod: selectedLivePayMethod,
+      payRef,
+      startDate: start.toISOString(),
+      expiryDate: expiry.toISOString(),
+      status: 'pending_review'
+    };
+
+    // Public-safe record (publicly readable — every visitor's browser loads
+    // this to render the floating widget). Deliberately excludes email and
+    // payRef, same privacy pattern as Ad Campaign and Music Boost floating ads.
+    const publicAd = {
+      id: orderId,
+      advertiser: form.name,
+      streamTitle: form.title,
+      platform: form.platform,
+      link: form.link,
+      caption: form.caption,
+      thumbUrl,
+      expiryDate: expiry.toISOString()
+    };
+
+    if (window._db && window._fsLib) {
+      const { collection, addDoc, serverTimestamp } = window._fsLib;
+      await addDoc(collection(window._db, 'live_boost_orders'), { ...fullRecord, createdAt: serverTimestamp() });
+      await addDoc(collection(window._db, 'live_float_ads'), { ...publicAd, createdAt: serverTimestamp() });
+    }
+
+    sendEmailConfirmation({
+      to_name: form.name,
+      email: form.email,
+      order_type: 'Live Streaming Boost',
+      plan_name: selectedLivePlan.label + ' — ' + form.title,
+      amount: selectedLivePlan.price,
+      transaction_id: payRef,
+      date: new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
+      delivery_time: selectedLivePlan.hours + ' hours'
+    });
+
+    showToast('🎉 Live boost submitted! Your widget goes live after review.');
+    setTimeout(() => showLiveFloatAd(publicAd), 2000);
+  } catch (err) {
+    console.error('Live boost submission failed:', err);
+    showToast('❌ Something went wrong submitting your live boost — please contact support.');
+  }
+}
+
+function showLiveFloatAd(ad) {
+  if (!ad) return;
+  if (new Date(ad.expiryDate) < new Date()) return;
+  if (sessionStorage.getItem('dismissed_live_' + ad.id)) return;
+
+  const existing = document.getElementById('liveFloatAdWidget');
+  if (existing) existing.remove();
+
+  const mediaHtml = ad.thumbUrl
+    ? `<img class="bfa-media" src="${ad.thumbUrl}" alt="Live thumbnail" onclick="window.open('${ad.link}','_blank');trackLiveAdClick('${ad.id}')">`
+    : `<div class="bfa-media-placeholder" onclick="window.open('${ad.link}','_blank');trackLiveAdClick('${ad.id}')">🔴</div>`;
+
+  const widget = document.createElement('div');
+  widget.id = 'liveFloatAdWidget';
+  widget.className = 'floating-ad';
+  widget.style.cssText = 'top:90px;bottom:auto;left:16px;right:auto;border-color:#ef4444;z-index:1798;';
+  widget.innerHTML = `
+    <div class="floating-ad-header" style="background:linear-gradient(135deg,#ef4444,var(--accent2));">
+      <span>🔴 LIVE NOW</span>
+      <button class="floating-ad-close" onclick="dismissLiveFloatAd('${ad.id}')">✕</button>
+    </div>
+    <div class="floating-ad-body">
+      ${mediaHtml}
+      <p><strong>${ad.streamTitle}</strong><br>${ad.advertiser} • ${ad.platform}${ad.caption ? '<br>' + ad.caption : ''}</p>
+      <a class="floating-ad-visit" href="${ad.link}" target="_blank" onclick="trackLiveAdClick('${ad.id}')">
+        🔴 Watch Live on ${ad.platform} →
+      </a>
+      <div class="floating-ad-sponsor">⚡ Sponsored by CipherTech.com</div>
+    </div>`;
+  document.body.appendChild(widget);
+}
+
+function dismissLiveFloatAd(adId) {
+  sessionStorage.setItem('dismissed_live_' + adId, 'true');
+  const w = document.getElementById('liveFloatAdWidget');
+  if (w) { w.style.opacity = '0'; w.style.transform = 'translateY(30px)'; setTimeout(() => w.remove(), 300); }
+}
+
+function trackLiveAdClick(adId) {
+  if (window._db && window._fsLib) {
+    const { collection, addDoc } = window._fsLib;
+    addDoc(collection(window._db, 'live_ad_clicks'), { adId, timestamp: new Date().toISOString() }).catch(console.error);
+  }
+}
+
+// Load an active live boost float ad on page load, same pattern as the
+// other floating ads (Ad Campaign, Boost, Music Boost).
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    if (window._db && window._fsLib) {
+      const { collection, getDocs, query, orderBy } = window._fsLib;
+      getDocs(query(collection(window._db, 'live_float_ads'), orderBy('expiryDate', 'desc')))
+        .then(snapshot => {
+          snapshot.forEach(d => {
+            const ad = d.data();
+            if (new Date(ad.expiryDate) > new Date() && !sessionStorage.getItem('dismissed_live_' + ad.id)) {
+              showLiveFloatAd(ad);
+            }
+          });
+        }).catch(() => {});
+    }
+  }, 5500);
+});
+
+window.addEventListener('load', () => setTimeout(renderLivePricingGrids, 500));
 
 // =================== FLOATING BOOST POST ADS ===================
 function getPlatformSvgIcon(platform) {
